@@ -14,8 +14,8 @@ public class InterruptorController {
     }
 
 
-    @GetMapping("/")
-    public String leerEstado(){
+    @GetMapping("/estado")
+    public Interruptor leerEstado(){
         return(interruptorService.getEstado());
     }
 

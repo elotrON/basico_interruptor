@@ -19,12 +19,9 @@ public class InterruptorService {
             interruptor.apagar();
     }
 
-    public String getEstado(){
+    public Interruptor getEstado(){
 
-        if(interruptor.isEstado())
-            return "Encendido";
-        else
-            return "Apagado";
+        return interruptor;
     }
 
 
